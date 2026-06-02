@@ -1,0 +1,28 @@
+{
+  "choose_language": "ભાષા પસંદ કરો",
+  "select_language_prompt": "તમારી પસંદગીની ભાષા પસંદ કરો",
+  "select_language_note": "ભાષાની બદલાવ એપ્લિકેશનની સીમિત સ્ક્રીન પર લાગુ થશે.",
+  "we_will_add_more": "અમે વધુ ભાષાઓ જલ્દી ઉમેરશું!",
+  "confirm": "ખાતરી કરો",
+  "title": "બધું",
+  "setProfilePicture": "પ્રોફાઇલ પિક્ચર સેટ કરો",
+  "berar": "બેરાર ફાઇનાન્સ લિમિટેડ",
+  "takePhoto": "ફોટો લો",
+  "chooseGallery": "ગેલેરીમાંથી પસંદ કરો",
+  "name": "નામ",
+  "mobileNumber": "મોબાઇલ નંબર",
+  "update": "અપડેટ કરો",
+  "drawerProfile": "પ્રોફાઇલ",
+  "drawerChooseLanguage": "ભાષા પસંદ કરો",
+  "drawerSetting": "સેટિંગ્સ",
+  "drawerContactUs": "અમારો સંપર્ક કરો",
+  "drawerNeedHelp": "મદદ જોઈએ",
+  "drawerTerms": "નિયમો અને શરતો",
+  "drawerPrivacy": "પ્રાઇવસી અને નીતિ",
+  "drawerAboutUs" :"આપણા વિશે"
+  "drawerLogout": "લૉગઆઉટ",
+  "drawerLastLogin": "છેલ્લો લૉગિન: {dateTime} (IST)",
+  "appTitle": "ડેશબોર્ડ",
+  "appTitle1": "બેરાર ફાઇનાન્સ લિમિટેડ",
+  "snackLogoutSuccess": "સફળતાપૂર્વક લૉગઆઉટ થયું"
+}

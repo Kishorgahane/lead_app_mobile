@@ -1,0 +1,28 @@
+{
+  "choose_language": "भाषा चुनें",
+  "select_language_prompt": "अपनी पसंदीदा भाषा चुनें",
+  "select_language_note": "भाषा परिवर्तन केवल कुछ स्क्रीन पर लागू होगा। अलर्ट अंग्रेजी में रहेंगे।",
+  "we_will_add_more": "हम जल्द ही और भाषाएँ जोड़ेंगे!",
+  "confirm": "पुष्टि करें",
+  "title": "सभी",
+  "setProfilePicture": "प्रोफ़ाइल चित्र सेट करें",
+  "berar": "बेरार फाइनेंस लिमिटेड",
+  "takePhoto": "फोटो लें",
+  "chooseGallery": "गैलरी से चुनें",
+  "name": "नाम",
+  "mobileNumber": "मोबाइल नंबर",
+  "update": "अपडेट करें",
+  "drawerProfile": "प्रोफ़ाइल",
+  "drawerChooseLanguage": "भाषा चुनें",
+  "drawerSetting": "सेटिंग्स",
+  "drawerContactUs": "संपर्क करें",
+  "drawerNeedHelp": "मदद चाहिए",
+  "drawerTerms": "नियम एवं शर्तें",
+  "drawerPrivacy": "गोपनीयता नीति",
+  "drawerAboutUs" :"हमारे बारे में"
+  "drawerLogout": "लॉगआउट",
+  "drawerLastLogin": "अंतिम लॉगिन: {dateTime} (IST)",
+  "appTitle": "डैशबोर्ड",
+  "appTitle1": "बरार फाइनेंस लिमिटेड",
+  "snackLogoutSuccess": "सफलतापूर्वक लॉगआउट"
+}

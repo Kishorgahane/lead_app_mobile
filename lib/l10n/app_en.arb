@@ -1,0 +1,28 @@
+{
+  "choose_language": "Choose Language",
+  "select_language_prompt": "Select your preferred language",
+  "select_language_note": "Change of language will be applicable for a limited number of screens inside the app.",
+  "we_will_add_more": "We will be adding more languages soon!",
+  "confirm": "Confirm",
+  "title": "All",
+  "setProfilePicture": "Set Profile Picture",
+  "berar": "Berar Finance Limited",
+  "takePhoto": "Take Photo",
+  "chooseGallery": "Choose from Gallery",
+  "name": "Name",
+  "mobileNumber": "Mobile Number",
+  "update": "Update",
+  "drawerProfile": "Profile",
+  "drawerChooseLanguage": "Choose Language",
+  "drawerSetting": "Settings",
+  "drawerContactUs": "Contact Us",
+  "drawerNeedHelp": "Need Help",
+  "drawerTerms": "Terms and Conditions",
+  "drawerPrivacy": "Privacy and Policy",
+  "drawerAboutUs" :"About Us"
+  "drawerLogout": "Logout",
+  "drawerLastLogin": "Last Login: {dateTime} (IST)",
+  "appTitle": "Dashboard",
+  "appTitle1": "Berar Finance Limited",
+  "snackLogoutSuccess": "Logout Successfully"
+}
